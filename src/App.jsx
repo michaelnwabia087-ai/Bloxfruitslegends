@@ -3,7 +3,7 @@ import Layout from "./components/Layout";
 import Home from "./components/Home";
 import About from "./components/About";
 import NotFound from "./components/NotFound";
-import Login from "./components/login";
+import Login from "./components/Login";
 import Register from "./components/Signup"
 import ChatLayout from "./components/ChatLayout";
 import Chat from "./pages/Chat";
